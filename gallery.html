@@ -46,7 +46,16 @@
     <img id="big" src="" alt="">
     <span class="nav" id="next">&#8250;</span>
   </div>
-
+  <script>
+    window.goatcounter = {
+      path: function (p) {
+        return location.pathname + location.search;
+      }
+    };
+  </script>
+  <script data-goatcounter="https://pfaffonfilm.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+</body>
   <script src="albums.js"></script>
   <script>
     const id = new URLSearchParams(location.search).get("album");
@@ -83,6 +92,13 @@
       current = photos.indexOf(src);
       big.src = src;
       lightbox.classList.add("open");
+      if (window.goatcounter && window.goatcounter.count) {
+        window.goatcounter.count({
+          path: "photo-" + album.id + "-" + src.split("/").pop(),
+          title: "Opened " + src,
+          event: true
+        });
+      }
     }
     function close() { lightbox.classList.remove("open"); }
     function step(dir) {
