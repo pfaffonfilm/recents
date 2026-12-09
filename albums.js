@@ -50,7 +50,7 @@ const albums = [
     id: "'23",
     title: "'23",
     folder: "pics/2023/",    
-    start: 69970001,               
+    start: 69979979,               
     end: 69980037,
     digits: 12,
     cover: 69980001
