@@ -14,7 +14,7 @@ const albums = [
   {
     id: "nov",
     title: "nov",
-    folder: "pics/nov_26",
+    folder: "pics/nov_26/",
     start: 71140001,
     end: 71140039,
     cover: 71140006,
