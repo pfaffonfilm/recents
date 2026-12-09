@@ -17,7 +17,6 @@ const albums = [
     folder: "pics/nov_26/",
     start: 71140001,
     end: 71140039,
-    cover: 71140006,
     digits: 12
   },
   {
